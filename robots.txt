@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /login.html
+Disallow: /src/login.html
+Disallow: /desktop_offline/
+Disallow: /db kode gs/
+Disallow: /scripts/
+
+Sitemap: https://sikobaelah.web.id/sitemap.xml
